@@ -68,7 +68,3 @@ Several cells load project files and a verified repair script from the original 
 This milestone preserves the experiment, its narrow measured result, and its negative findings. Further blind reruns of the same configuration are not planned. Reliable historical-document recognition remains future research work.
 
 Prepared as an independent HumanAI screening portfolio project. **Official screening acceptance or completion certification is not claimed.**
-
-## Disclosure and rights
-
-Generative AI assisted code, documentation and notebook presentation cleanup. Recorded model outputs require human verification. This repository currently has no selected distribution license; supplied scan and reference material retain their upstream rights.
